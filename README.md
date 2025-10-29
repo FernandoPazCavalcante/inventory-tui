@@ -20,7 +20,7 @@ Based on the tutorial from [BekBrase YouTube channel](https://www.youtube.com/wa
 
 1. Clone or download this repository:
 ```bash
-cd inv-go
+cd inventory-tui
 ```
 
 2. Install dependencies:
@@ -68,7 +68,7 @@ Inventory data is automatically saved to `inventory.json` in the same directory 
 ## Project Structure
 
 ```
-inv-go/
+inventory-tui/
 ├── main.go          # Main application code
 ├── go.mod           # Go module dependencies
 ├── go.sum           # Dependency checksums
